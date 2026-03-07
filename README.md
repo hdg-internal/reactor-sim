@@ -3,6 +3,7 @@
 reactor-sim is a simple simulation framework for modeling chemical or nuclear reactor behavior.
 
 ## Structure required
+```
 reactor-sim/
 │
 ├── README.md
@@ -23,6 +24,7 @@ reactor-sim/
 │
 └── tests/
     └── test_simulation.py
+```
 
 ## Features
 
@@ -34,3 +36,4 @@ reactor-sim/
 
 ```bash
 pip install -r requirements.txt
+
